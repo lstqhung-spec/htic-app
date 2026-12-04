@@ -4,7 +4,7 @@ Phòng 16.05, Tầng 16, Tòa nhà Golden King, 15 Nguyễn Lương Bằng, P. T
 call
 0379 044 299
 mail
-contact@htic.com.vn
+contact@hticlaw.vn
 schedule
 Thứ 2 – Thứ 6 · 08:30 – 18:00
 Lĩnh vực tư vấn

@@ -214,7 +214,7 @@ KẾT NỐI VỚI LUẬT SƯ
 Hotline trực tiếp
 0379 044 299
 Email tiếp nhận
-contact@htic.com.vn
+contact@hticlaw.vn
 Trụ sở văn phòng
 Phòng 16.05, Tầng 16, Tòa nhà Golden King, 15 Nguyễn Lương Bằng, P. Tân Mỹ, TP. Hồ Chí Minh
 

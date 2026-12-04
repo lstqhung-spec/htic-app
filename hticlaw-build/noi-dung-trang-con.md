@@ -151,7 +151,7 @@ KẾT NỐI VỚI LUẬT SƯ
 Hotline trực tiếp
 0379 044 299
 Email tiếp nhận
-contact@htic.com.vn
+contact@hticlaw.vn
 Trụ sở văn phòng
 Phòng 16.05, Tầng 16, Tòa nhà Golden King, 15 Nguyễn Lương Bằng, P. Tân Mỹ, TP. Hồ Chí Minh
 ### 
@@ -397,7 +397,7 @@ Hotline 0379 044 299
 =====================
 URL: https://hticlaw.vn/lien-he/
 TITLE: Liên hệ Công ty Luật HTIC | Đặt lịch tư vấn luật sư TP.HCM
-META: Liên hệ Công ty Luật HTIC: hotline 0379 044 299, email contact@htic.com.vn, văn phòng tại TP.HCM. Gửi yêu cầu tư vấn trực tuyến.
+META: Liên hệ Công ty Luật HTIC: hotline 0379 044 299, email contact@hticlaw.vn, văn phòng tại TP.HCM. Gửi yêu cầu tư vấn trực tuyến.
 ---------------------
 Hỏi: 
 Trang chủLiên hệ
@@ -408,7 +408,7 @@ Hotline / Zalo
 0379 044 299
 Gọi hoặc nhắn Zalo trong giờ làm việc
 Email
-contact@htic.com.vn
+contact@hticlaw.vn
 Gửi tài liệu và yêu cầu tư vấn
 Facebook
 facebook.com/hticlawfirm
@@ -417,7 +417,7 @@ Văn phòng
 Tầng 16, Golden King, 15 Nguyễn Lương Bằng, P. Tân Mỹ, TP.HCM
 Thứ 2 – Thứ 6 · 08:30 – 18:00
 ## Gửi yêu cầu tư vấn
-Điền thông tin để soạn email gửi đến contact@htic.com.vn. Quý khách cần bấm Gửi trong ứng dụng email để hoàn tất. Nếu không mở được ứng dụng email, vui lòng liên hệ qua số điện thoại hoặc Zalo trên trang.
+Điền thông tin để soạn email gửi đến contact@hticlaw.vn. Quý khách cần bấm Gửi trong ứng dụng email để hoàn tất. Nếu không mở được ứng dụng email, vui lòng liên hệ qua số điện thoại hoặc Zalo trên trang.
 Họ và tên *
 Công ty
 Số điện thoại *
@@ -501,7 +501,7 @@ Cần tư vấn về Bất động sản & Xây dựng?
 Gửi yêu cầu hoặc gọi trực tiếp, luật sư HTIC sẽ liên hệ trong giờ làm việc.
 Đặt lịch tư vấn 
 0379 044 299
-contact@htic.com.vn
+contact@hticlaw.vn
 Lĩnh vực dịch vụ
 Bất động sản & Xây dựng
 Doanh nghiệp & Quản trị
@@ -621,7 +621,7 @@ Cần tư vấn về Tranh chấp & Tố tụng?
 Gửi yêu cầu hoặc gọi trực tiếp, luật sư HTIC sẽ liên hệ trong giờ làm việc.
 Đặt lịch tư vấn 
 0379 044 299
-contact@htic.com.vn
+contact@hticlaw.vn
 Lĩnh vực dịch vụ
 Bất động sản & Xây dựng
 Doanh nghiệp & Quản trị
@@ -741,7 +741,7 @@ Cần tư vấn về Giấy phép & Tuân thủ?
 Gửi yêu cầu hoặc gọi trực tiếp, luật sư HTIC sẽ liên hệ trong giờ làm việc.
 Đặt lịch tư vấn 
 0379 044 299
-contact@htic.com.vn
+contact@hticlaw.vn
 Lĩnh vực dịch vụ
 Bất động sản & Xây dựng
 Doanh nghiệp & Quản trị
@@ -861,7 +861,7 @@ Cần tư vấn về Hợp đồng?
 Gửi yêu cầu hoặc gọi trực tiếp, luật sư HTIC sẽ liên hệ trong giờ làm việc.
 Đặt lịch tư vấn 
 0379 044 299
-contact@htic.com.vn
+contact@hticlaw.vn
 Lĩnh vực dịch vụ
 Bất động sản & Xây dựng
 Doanh nghiệp & Quản trị
@@ -981,7 +981,7 @@ Cần tư vấn về M&A & Đầu tư?
 Gửi yêu cầu hoặc gọi trực tiếp, luật sư HTIC sẽ liên hệ trong giờ làm việc.
 Đặt lịch tư vấn 
 0379 044 299
-contact@htic.com.vn
+contact@hticlaw.vn
 Lĩnh vực dịch vụ
 Bất động sản & Xây dựng
 Doanh nghiệp & Quản trị
@@ -1101,7 +1101,7 @@ Cần tư vấn về Doanh nghiệp & Quản trị?
 Gửi yêu cầu hoặc gọi trực tiếp, luật sư HTIC sẽ liên hệ trong giờ làm việc.
 Đặt lịch tư vấn 
 0379 044 299
-contact@htic.com.vn
+contact@hticlaw.vn
 Lĩnh vực dịch vụ
 Bất động sản & Xây dựng
 Doanh nghiệp & Quản trị
@@ -1220,7 +1220,7 @@ Cần tư vấn về Sở hữu trí tuệ?
 Gửi yêu cầu hoặc gọi trực tiếp, luật sư HTIC sẽ liên hệ trong giờ làm việc.
 Đặt lịch tư vấn 
 0379 044 299
-contact@htic.com.vn
+contact@hticlaw.vn
 Lĩnh vực dịch vụ
 Bất động sản & Xây dựng
 Doanh nghiệp & Quản trị
@@ -1340,7 +1340,7 @@ Cần tư vấn về Tài chính – Ngân hàng?
 Gửi yêu cầu hoặc gọi trực tiếp, luật sư HTIC sẽ liên hệ trong giờ làm việc.
 Đặt lịch tư vấn 
 0379 044 299
-contact@htic.com.vn
+contact@hticlaw.vn
 Lĩnh vực dịch vụ
 Bất động sản & Xây dựng
 Doanh nghiệp & Quản trị
@@ -1460,7 +1460,7 @@ Cần tư vấn về Thuế & Kế toán?
 Gửi yêu cầu hoặc gọi trực tiếp, luật sư HTIC sẽ liên hệ trong giờ làm việc.
 Đặt lịch tư vấn 
 0379 044 299
-contact@htic.com.vn
+contact@hticlaw.vn
 Lĩnh vực dịch vụ
 Bất động sản & Xây dựng
 Doanh nghiệp & Quản trị
@@ -1579,7 +1579,7 @@ Cần tư vấn về Xuất khẩu lao động & Du học?
 Gửi yêu cầu hoặc gọi trực tiếp, luật sư HTIC sẽ liên hệ trong giờ làm việc.
 Đặt lịch tư vấn 
 0379 044 299
-contact@htic.com.vn
+contact@hticlaw.vn
 Lĩnh vực dịch vụ
 Bất động sản & Xây dựng
 Doanh nghiệp & Quản trị

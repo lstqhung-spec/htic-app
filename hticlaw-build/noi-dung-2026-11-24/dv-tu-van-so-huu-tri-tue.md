@@ -69,7 +69,7 @@ Cần tư vấn về Sở hữu trí tuệ?
 Gửi yêu cầu hoặc gọi trực tiếp, luật sư HTIC sẽ liên hệ trong giờ làm việc.
 Đặt lịch tư vấn
 0379 044 299
-contact@htic.com.vn
+contact@hticlaw.vn
 LĨNH VỰC DỊCH VỤ
 Bất động sản & Xây dựng
 Doanh nghiệp & Quản trị

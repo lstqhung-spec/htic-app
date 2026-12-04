@@ -7,7 +7,7 @@ SITE = {
     "phone": "0379 044 299",
     "phone_tel": "+84379044299",
     "zalo": "https://zalo.me/1450763104944986971",
-    "email": "contact@htic.com.vn",
+    "email": "contact@hticlaw.vn",
     "address": "Phòng 16.05, Tầng 16, Tòa nhà Golden King, 15 Nguyễn Lương Bằng, P. Tân Mỹ, TP. Hồ Chí Minh",
     "address_short": "Tầng 16, Golden King, 15 Nguyễn Lương Bằng, P. Tân Mỹ, TP.HCM",
     "map_q": "Golden King, 15 Nguyễn Lương Bằng, Tân Mỹ, Thành phố Hồ Chí Minh",

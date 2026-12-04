@@ -10,7 +10,7 @@ HOTLINE / ZALO
 0379 044 299
 Gọi hoặc nhắn Zalo trong giờ làm việc
 EMAIL
-contact@htic.com.vn
+contact@hticlaw.vn
 Gửi tài liệu và yêu cầu tư vấn
 FACEBOOK
 facebook.com/hticlawfirm
@@ -20,7 +20,7 @@ Tầng 16, Golden King, 15 Nguyễn Lương Bằng, P. Tân Mỹ, TP.HCM
 Thứ 2 – Thứ 6 · 08:30 – 18:00
 
 ## Gửi yêu cầu tư vấn
-Điền thông tin để soạn email gửi đến contact@htic.com.vn. Quý khách cần bấm Gửi trong ứng dụng email để hoàn tất. Nếu không mở được ứng dụng email, vui lòng liên hệ qua số điện thoại hoặc Zalo trên trang.
+Điền thông tin để soạn email gửi đến contact@hticlaw.vn. Quý khách cần bấm Gửi trong ứng dụng email để hoàn tất. Nếu không mở được ứng dụng email, vui lòng liên hệ qua số điện thoại hoặc Zalo trên trang.
 HỌ VÀ TÊN *
 CÔNG TY
 SỐ ĐIỆN THOẠI *
