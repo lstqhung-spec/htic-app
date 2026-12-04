@@ -65,10 +65,8 @@ def header(active=''):
 <a class="flex items-center gap-1 {cls('dich-vu')} hover:text-[#243e8f] font-semibold py-2" href="/dich-vu/">Lĩnh vực dịch vụ {icon('expand_more','text-[16px] text-slate-600 group-hover:rotate-180 transition-transform')}</a>
 <div class="dd absolute left-1/2 -translate-x-1/2 top-full hidden group-hover:grid grid-cols-2 gap-1 bg-white rounded-xl shadow-[0_12px_40px_rgba(36,62,143,0.16)] border border-slate-100 p-space-sm w-[520px]">{svc_items}<a class="col-span-2 mt-1 px-space-md py-2 text-[14px] font-bold text-[#0f71b9] border-t border-slate-100" href="/dich-vu/">Xem tất cả lĩnh vực →</a></div>
 </div>
-<div class="relative group py-space-sm">
-<a class="flex items-center gap-1 {cls('tin-tuc')} hover:text-[#243e8f] font-semibold py-2" href="/tin-tuc/">Tin tức &amp; Bài viết {icon('expand_more','text-[16px] text-slate-600 group-hover:rotate-180 transition-transform')}</a>
-<div class="dd absolute left-0 top-full hidden group-hover:flex flex-col gap-0.5 bg-white rounded-xl shadow-[0_12px_40px_rgba(36,62,143,0.16)] border border-slate-100 p-space-sm w-[240px]">{news_items}</div>
-</div>
+<a class="{cls('tin-phap-ly')} hover:text-[#243e8f] font-semibold py-2" href="/tin-phap-ly/">Tin tức</a>
+<a class="{cls('bai-viet-phap-ly')} hover:text-[#243e8f] font-semibold py-2" href="/bai-viet-phap-ly/">Bài viết</a>
 <a class="{cls('lien-he')} hover:text-[#243e8f] font-semibold py-2" href="/lien-he/">Liên hệ</a>
 </nav>
 <div class="flex items-center gap-space-sm">
@@ -80,8 +78,8 @@ def header(active=''):
 <div class="border-b border-slate-100 pb-2">{mob_about}</div>
 <a class="block py-3 text-[17px] font-semibold text-[#16285c]" href="/dich-vu/">Lĩnh vực dịch vụ</a>
 <div class="border-b border-slate-100 pb-2">{mob_svc}</div>
-<a class="block py-3 text-[17px] font-semibold text-[#16285c]" href="/tin-tuc/">Tin tức &amp; Bài viết</a>
-<div class="border-b border-slate-100 pb-2">{mob_news}</div>
+<a class="block py-3 text-[17px] font-semibold text-[#16285c] border-b border-slate-100" href="/tin-phap-ly/">Tin tức</a>
+<a class="block py-3 text-[17px] font-semibold text-[#16285c] border-b border-slate-100" href="/bai-viet-phap-ly/">Bài viết</a>
 <a class="block py-3 text-[17px] font-semibold text-[#16285c] border-b border-slate-100" href="/lien-he/">Liên hệ</a>
 <a class="mt-space-md flex items-center justify-center gap-2 bg-[#243e8f] text-white font-bold py-3.5 rounded-lg" href="tel:{S['phone_tel']}">{icon('call','text-[18px]')}Gọi {S['phone']}</a>
 </div></details>
@@ -617,7 +615,7 @@ def build_news(key):
            "hasPart": [{"@type": "Article", "headline": html.unescape(x['t']), "url": BASE + x['l'], "datePublished": x['d']} for x in items]}]
     title = f"{c['name']} | Công ty Luật HTIC" if key != 'all' else 'Tin tức & Bài viết pháp lý | Công ty Luật HTIC'
     c = dict(c, name=c['name'] if key != 'all' else 'Tin tức & Bài viết')
-    return page(c['path'], title, c['lead'][:155], body + NEWS_JS, 'tin-tuc', FALLBACK_IMG, ld, crumbs)
+    return page(c['path'], title, c['lead'][:155], body + NEWS_JS, c['path'].strip('/') if key != 'all' else 'tin-tuc', FALLBACK_IMG, ld, crumbs)
 
 def build_news_hub():
     return build_news('all')
@@ -640,7 +638,7 @@ if __name__ == '__main__':
     write('../hticlaw-build/_motion.html', MOTION_HEAD + '\n' + MOTION_JS)
     # bo khung dung chung cho cac trang WordPress (theme doc tu /assets/wp/)
     write('assets/wp/header.html', header())
-    write('assets/wp/header-news.html', header('tin-tuc'))
+    write('assets/wp/header-news.html', header())
     LAZY_FIX = """<script id="htic-lazyfix">(function(){[].forEach.call(document.querySelectorAll('img[data-src]'),function(i){if(i.src&&i.src.indexOf('data:')!==0)return;if(!i.closest('#site-header,.hero-in')&&i.getBoundingClientRect().top>innerHeight)i.loading='lazy';if(i.dataset.srcset)i.srcset=i.dataset.srcset;if(i.dataset.sizes)i.sizes=i.dataset.sizes;i.src=i.dataset.src;i.removeAttribute('data-src');i.classList.remove('litespeed-lazy')});[].forEach.call(document.querySelectorAll('iframe[data-src]'),function(f){if(!f.src||f.src.indexOf('about:')===0){f.loading='lazy';f.src=f.dataset.src}})})();</script>"""
     write('assets/wp/footer.html', footer() + '\n' + LAZY_FIX + '\n' + MOTION_JS)
     print('\n'.join(out))
