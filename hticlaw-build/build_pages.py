@@ -384,7 +384,7 @@ def person(n, r, img, big=False):
 <figcaption class="pt-space-sm"><p class="font-bold text-[#16285c] {"text-[17px]" if big else "text-[15px]"}">{E(n)}</p><p class="text-[13px] text-text-secondary">{E(r)}</p></figcaption></figure>'''
 
 def build_about():
-    stats = [('2011', 'Năm khởi đầu (tiền thân Pháp Chính)'), ('10', 'Lĩnh vực tư vấn'), ('12', 'Luật sư & chuyên gia'), ('VI · EN · JA', 'Ngôn ngữ làm việc')]
+    stats = [('2011', 'Năm khởi đầu (tiền thân Pháp Chính)'), ('10', 'Lĩnh vực tư vấn'), ('13', 'Luật sư & chuyên gia'), ('VI · EN · JA', 'Ngôn ngữ làm việc')]
     st = ''.join(f'<div class="py-space-md"><div class="text-[34px] md:text-[40px] font-extrabold text-[#243e8f] tracking-tight">{a}</div><div class="text-[13px] uppercase tracking-wider font-semibold text-text-secondary mt-1">{E(b)}</div></div>' for a, b in stats)
     vals = ''.join(f'''<div class="relative p-space-lg rounded-2xl bg-white border border-slate-200 overflow-hidden">
 <span class="absolute -right-2 -top-6 text-[120px] font-extrabold text-[#243e8f]/[0.06] leading-none select-none">{k}</span>
