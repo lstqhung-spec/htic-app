@@ -211,7 +211,7 @@ TEAM_EXPERTS = [
     ("Nguyễn Thị Kim Ngọc", "Chuyên viên Pháp chế", "/anh/chan-dung/10_nguyen_thi_kim_ngoc.webp"),
     ("Cao Ý Mỹ", "Chuyên viên Pháp chế", "/anh/chan-dung/11_cao_y_my.webp"),
     ("Nguyễn Thị Thu Trang", "Chuyên viên Pháp chế", "/anh/chan-dung/12_nguyen_thi_thu_trang.webp"),
-    ("Trịnh Thùy Linh", "Chuyên viên Pháp chế", "/anh/chan-dung/13_trinh_thuy_linh.webp"),
+    ("Trịnh Thùy Linh", "Chuyên viên Pháp chế", "/anh/chan-dung/13_trinh_thuy_linh.webp?v=2"),
 ]
 
 VALUES = [
